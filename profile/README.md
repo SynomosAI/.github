@@ -50,8 +50,18 @@ SynomosAI（诺莫斯 AI）是一套以**身份（Identity）· 溯源（Traceab
 | 协议 Protocol | [`zhaoxinghua09-cell/uibc-core`](https://github.com/zhaoxinghua09-cell/uibc-core) | 参考实现 + 一致性测试（代码 Apache-2.0） |
 | 验证 Verification | [`zhaoxinghua09-cell/silent-failure-catalog`](https://github.com/zhaoxinghua09-cell/silent-failure-catalog) · [`zhaoxinghua09-cell/assayance`](https://github.com/zhaoxinghua09-cell/assayance) | silent-failure 目录 · 判定「一个检查是不是检查」的元方法 |
 | 入口 Entry | [`zhaoxinghua09-cell/LGD`](https://github.com/zhaoxinghua09-cell/LGD) | 公开入口与贡献体系：RUN IT / BREAK IT / BUILD IT |
+| 评审 Bench | [``SynomosAI/open-review-bench``](https://github.com/SynomosAI/open-review-bench) | 可复跑、可复算的评审台（a bench, not a body）：九席具名 AI 各自预审与发声 · 按 subject 链出一卷记录 · 机器只念事实，签名必须是人 · 缺口写成卡片而非藏起来 |
 
 > LGD 治理线的理论仓、协议仓、验证仓与入口仓，统一维护于 [`zhaoxinghua09-cell`](https://github.com/zhaoxinghua09-cell)。
+### 评审台 · 可运行的那一版
+
+[`open-review-bench`](https://github.com/SynomosAI/open-review-bench) 是上面四层里「验证」与「入口」两层的合体，做三件事：
+
+1. **九席具名 AI 席位**各自审自己那一段（骨架 / 运转 / 医疗 / ITU / W3C / 法务 / 见证 / 章程 / 教学），只念当场算出来的事实，不评判理论；
+2. **按 subject 链一卷记录**：要评审某个对象时，能一键调出它的全部历史（谁在何时核过什么、链有没有断）；
+3. **外人可自行复跑**：`python seat_voice.py --selftest`、`gap-cards/gap_cards.py --selftest`、`human_sign.py selftest` 三条自检即可验；提一句"没覆盖"就落一张缺口卡（见 `CONTRIBUTING.md` 三档参与）。
+
+边界与本页一致：**不发认证、不出合格证、不代表任何标准组织**；记录带 OpenTimestamps 外锚，未确认前只写 pending。
 
 ### 权属宣告（照抄《LGD 对外表述规范》v1.4 §3.2）
 
