@@ -53,6 +53,7 @@ SynomosAI（诺莫斯 AI）是一套以**身份（Identity）· 溯源（Traceab
 | 评审 Bench | [``SynomosAI/open-review-bench``](https://github.com/SynomosAI/open-review-bench) | 可复跑、可复算的评审台（a bench, not a body）：九席具名 AI 各自预审与发声 · 按 subject 链出一卷记录 · 机器只念事实，签名必须是人 · 缺口写成卡片而非藏起来 |
 
 > LGD 治理线的理论仓、协议仓、验证仓与入口仓，统一维护于 [`zhaoxinghua09-cell`](https://github.com/zhaoxinghua09-cell)。
+
 ### 评审台 · 可运行的那一版
 
 [`open-review-bench`](https://github.com/SynomosAI/open-review-bench) 是上面四层里「验证」与「入口」两层的合体，做三件事：
