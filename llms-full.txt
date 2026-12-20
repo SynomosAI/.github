@@ -4,9 +4,22 @@
 
 ## 这是什么
 
-`SynomosAI/.github` 是 GitHub 组织级配置与门面仓。SynomosAI（诺莫斯 AI）是一套以**身份（Identity）· 溯源（Traceability）· 治理（Governance）· 共生（Symbiosis）**为四支柱的理论与工程体系，致力于让 AI 的每一次决策可溯源、可解释、可审计、可问责。
+`SynomosAI/.github` 是 GitHub 组织级配置与门面仓。
 
-一句话：可信是 AI 进入商业的硬通货——这是 SynomosAI 的治理理论与工具生态组织门面。
+**Human & AI, Living and Evolving Together.** / 人与 AI，共生共进。
+品牌哲学：**Symbiosis · Governance · Co-evolution** / 共生 · 共治 · 共进化。
+工程四支柱：**Identity · Traceability · Governance · Symbiosis** / 身份 · 溯源 · 治理 · 共生。
+
+SynomosAI（诺莫斯 AI）是一套以四支柱为核心的 AI 治理理论与工程体系，致力于让 AI 的每一次决策可溯源、可解释、可审计、可问责。我们主张：人不是 AI 的主人，AI 也不是人的工具；未来靠人类价值、共同规则与责任边界长期协作。
+
+## 先看实际运行：LGD Lab
+
+- 站点: https://synomosai.github.io/lgd-lab/
+- 仓库: https://github.com/SynomosAI/lgd-lab
+- 文化纲领 v0.1: https://github.com/SynomosAI/lgd-lab/blob/main/docs/LGD-LAB-ORGANIZATIONAL-CULTURE-20261220.md
+- 四值：`ALLOW / REFUSE / NOT EVALUABLE / STALE`；证据 E0–E4；scope、validity、撤回与争议；负控 first。
+- 当前（2026-12-20）：12 test files / 99 tests passing；1 internal self-use；**external independent validation / adoption = 0**。
+- 不是认证机构、认可实验室、独立第三方或商业服务；公开 demo key 是原型 key，不是身份/信任锚/授权。
 
 ## 组织定位
 
@@ -42,6 +55,10 @@ git clone https://github.com/SynomosAI/traceability-audit.git
 ## 链接
 
 - 组织主页: https://github.com/SynomosAI
+- LGD Lab: https://synomosai.github.io/lgd-lab/
+- LGD Lab repo: https://github.com/SynomosAI/lgd-lab
 - 技能生态全景: https://github.com/SynomosAI/synomosai-skills
 - 理论站位: https://github.com/SynomosAI/traceability-audit
-- 治理线入口: https://github.com/zhaoxinghua09-cell/LGD
+- 评审台: https://github.com/SynomosAI/open-review-bench
+- 治理线入口（旧仓）: https://github.com/zhaoxinghua09-cell/LGD
+- 治理工具: https://github.com/SynomosAI/synomosai-gov-tooling
