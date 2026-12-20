@@ -1,19 +1,31 @@
 # SynomosAI（诺莫斯 AI）· 组织门面仓
 
-> AI 治理理论与工程体系组织（SynomosAI initiative）：身份（Identity）· 溯源（Traceability）· 治理（Governance）· 共生（Symbiosis）四支柱。
+> **Human & AI, Living and Evolving Together.** / 人与 AI，共生共进。
+> 品牌哲学：Symbiosis · Governance · Co-evolution / 共生 · 共治 · 共进化。
+> 工程四支柱：Identity · Traceability · Governance · Symbiosis / 身份 · 溯源 · 治理 · 共生。
 
 `SynomosAI/.github` 是 GitHub 组织级配置与门面仓：组织首页 Profile、组织级 SECURITY.md、CODEOWNERS 与 AI 可发现性文件。
 
 ## 核心
 
-- [profile/README.md](profile/README.md): 组织首页展示内容（与根 README 同源）
+- [profile/README.md](profile/README.md): 组织首页展示内容（与根 README 同步）
 - [README.md](README.md): 本仓库说明与组织总览
+- [README.en.md](README.en.md): English organization home
+- [profile/assets/synomosai-banner.svg](profile/assets/synomosai-banner.svg): 组织主页品牌 banner
 - [SECURITY.md](SECURITY.md): 组织级安全策略
 - [CODEOWNERS](CODEOWNERS): 代码审查所有者
 
 ## 在线
 
 - 组织主页: https://github.com/SynomosAI
+- **LGD Lab（先从这里看实际运行）**: https://synomosai.github.io/lgd-lab/ · https://github.com/SynomosAI/lgd-lab
+- LGD Lab 文化纲领 v0.1: https://github.com/SynomosAI/lgd-lab/blob/main/docs/LGD-LAB-ORGANIZATIONAL-CULTURE-20261220.md
 - 技能生态全景: https://github.com/SynomosAI/synomosai-skills
 - 理论站位: https://github.com/SynomosAI/traceability-audit
-- 治理线入口（个人号）: https://github.com/zhaoxinghua09-cell/LGD
+- 评审台: https://github.com/SynomosAI/open-review-bench
+- 治理线入口（旧仓）: https://github.com/zhaoxinghua09-cell/LGD
+- 治理工具: https://github.com/SynomosAI/synomosai-gov-tooling
+
+## 边界
+
+公开原型与工具化探索，不是认证机构、认可实验室或独立第三方；LGD Lab 的外部独立验证 / 采用 = 0（2026-12-20）。外部标准引用先核实原文；路线图事项不写成已上线。
